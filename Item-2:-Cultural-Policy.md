@@ -14,8 +14,13 @@ A case we would like to minimize or ideally, avoid altogether is our product not
 
 
 C. 5-Word Culture Summary
+
 Service
+
 Ethical-Security
+
 Support
+
 Excellence
+
 Trust
