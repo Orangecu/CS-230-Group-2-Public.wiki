@@ -1,4 +1,5 @@
 Item 1 : Business Plan
+
 A. Company Name
 
 CyberGate Enterprises
@@ -17,7 +18,6 @@ What problems exist in cyberspace today that pose the greatest threat to people?
 How are the less-affluent organizations and nations able to protect themselves against cyber warfare?
  
 C. External Opportunities
-
 
 CyberGate offers its services to a variety of clients, and one of our most frequent types of clients would be government agencies, which regularly contract certain duties such as cyber security out to private companies, making them reliable and consistent clients for us. The primary government agency specializing in educating the public about cyber security in the domestic U.S. would be the Cybersecurity and Infrastructure Security Agency (CISA) [https://www.cisa.gov/]. CISA frequently collaborates with other government agencies and civilian companies to help in their goal of making sure both businesses and individuals are knowledgeable on how to protect against cyber threats, as well as providing avenues to solve problems. Collaborating with CISA would open up CyberGate to an even greater range of clients and give us an opportunity to work on projects like developing cyber awareness programs or contracting us to aid in the protection of a business in need.
 
