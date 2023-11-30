@@ -6,6 +6,7 @@ CyberGate Enterprises
 
 
 B. Long-Term Vision Statement
+
 -Goals
 Our company wishes to provide professional help in cyber security. Big and new companies alike typically utilize some form of database, stored on the internet, especially those that are utilizing a website domain. They also have many employees, which is always a cyber security risk due to human error. This company will help to defend against cyber attacks, using different methods, such as pen testing the websites/software the businesses use, as well as providing software like an anti-phishing application for the employees to use to reduce the risk of a cyber security breach.
 
