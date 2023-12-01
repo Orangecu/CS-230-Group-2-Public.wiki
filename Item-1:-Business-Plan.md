@@ -29,29 +29,37 @@ CyberGate offers its services to a variety of clients, and one of our most frequ
 
 D. Meet the Team
 
-Daniel:
-Picture link
+Daniel D.:
+
+![20231130_194311](https://github.com/Orangecu/CS-230-Group-2-Public/assets/123705184/153858f5-58a2-4e7b-bcfd-aadbb7febc06)
+
+
 
 Brief Biography:
 
 Daniel Dongon is a Computer Science major at CSU East Bay and attending UC Berkeley part-time. Currently employed by the U.S. Army, Dongon has experience with both the cyber warfare and signal operations sectors of the military having been temporarily assigned to shadow the 319th Signal Battalion at Camp Parks, Dublin, CA and is currently in competition for an internship at the Aberdeen Test Center. Proficiency in academics from understanding C++, Python, and more, while also receiving specialized training in military signaling equipment makes him an excellent source to go to in regards to understanding the environment, operations and employment of cyber warfare and its effects on everyday life.
 
 
-Hansen:
-Picture link
+Hansen Q.:
+
+
+![IMG_2395](https://github.com/Orangecu/CS-230-Group-2-Public/assets/123705184/3410d2e5-91bb-4cd9-85a4-0d7116740ffc)
+
 
 Brief Biography:
 
 Hansen is a student at California State University East Bay, majoring in Computer Science. He is currently working on a bachelor's degree, being on their junior year of college. He has worked with others in developing completed projects, utilizing languages such as C++ and python to complete assignments. He’s also had some experience in categorizing data and indexing systems due to his experience working in a school library. Some things related to the field include his courses upon cybersecurity itself, in which he had learned different methods people use to find flaws in a system and gain access to a user’s device.
 
-Yuchen:
-Picture link
+Yuchen J.:
+
 
 Brief Biography:
 Yuchen is a international at California State University East Bay, Major in Computer science. He is currently studying in Bachelor’s degree, and on his junior year of collage. He has worked mostly with java and Python, showing a keen interest in backend development and system architecture. Yuchen has also dabbled in mobile application development, with a few of his projects available on Android platforms. Originally from Shanghai, Yuchen brings a unique perspective to the table, having been exposed to different tech environments and cultures. This international exposure has honed his adaptability and ability to work in diverse teams.  
 
-Mika:
-Picture link (temporary)
+Mika D.:
+
+![4b57ac7aed8e481340510cad5c9af6d5](https://github.com/Orangecu/CS-230-Group-2-Public/assets/123705184/a268bd33-f379-4c3b-b644-6bd039ff3941)
+
 
 Brief Biography:
 
