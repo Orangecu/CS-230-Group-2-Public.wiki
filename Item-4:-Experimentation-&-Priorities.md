@@ -18,6 +18,22 @@ OKR #2:
 
 O- Establish long-lasting and trustworthy relationships with our clients
 
-KR1- Implement a review survey for each client
+KR1- Implement a review survey for each client and achieve at least a 80% response rate
 
-Experiment- Develop a client survey which includes questions about as many details on our performance as possible. Also be able to track how many times a client has returned to using our services and ask why they chose to do so. 
+Experiment- Develop a client survey which includes questions about as many details on our performance as possible. Also be able to track how many times a client has returned to using our services and ask why they chose to do so. Input section for suggestions for us to potentially implement.
+
+Tools- Google forms
+
+Customer Involvement- The feedback provided from the customer will be given proper attention. CyberGate will fairly consider each point and act on any severe cases of disapproval.
+
+OKR #2:
+
+O- Expand our borders to possess a client base of an international scale.
+
+KR1- Reach out to and obtain at least 1 business client in South Korea, Japan, Germany, and France each.
+
+Experiment- Conduct a widespread advertising campaign targeted to companies in those foreign markets. As the clients would be companies or agencies, priority would be on physical salespeople to reach out and propose CyberGate to prominent figures in each company. Online advertising would be used to supplement the effort by using social media accounts to establish a presence and begin connecting to companies via the internet first.
+
+Tools- Social media accounts, sales representatives
+
+Customer Involvement- The existing clients currently held in the states could contribute by suggesting CyberGate to their international partners or branches.
