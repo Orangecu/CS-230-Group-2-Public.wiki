@@ -26,7 +26,7 @@ Tools- Google forms
 
 Customer Involvement- The feedback provided from the customer will be given proper attention. CyberGate will fairly consider each point and act on any severe cases of disapproval.
 
-OKR #2:
+OKR #3:
 
 O- Expand our borders to possess a client base of an international scale.
 
