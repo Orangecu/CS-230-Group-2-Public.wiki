@@ -8,12 +8,15 @@ CyberGate Enterprises
 B. Long-Term Vision Statement
 
 -Goals
+
 Our company wishes to provide professional help in cyber security. Big and new companies alike typically utilize some form of database, stored on the internet, especially those that are utilizing a website domain. They also have many employees, which is always a cyber security risk due to human error. This company will help to defend against cyber attacks, using different methods, such as pen testing the websites/software the businesses use, as well as providing software like an anti-phishing application for the employees to use to reduce the risk of a cyber security breach.
 
 -Origin of Concept
+
 Our idea for cyber security comes from concerns over internet security. We wish to emulate the white hat hackers and their methods to help provide a much safer environment to protect our data from outside forces, who wish to use our data and breach our privacy. It also comes from the fact that many people fall for phishing scams or other social engineering tactics. Not to mention, even big companies such as Facebook can fall victim to data breaches, potentially giving out millions of private information for the world to see.
 
 -Purpose, Values, Mission, and Essential Questions
+
 CyberGate Enterprise’s mission and purpose is to offer the expertise of our staff of cybersecurity professionals in order to provide our business and government clients with the best cyberspace protection available and in an accessible manner. Our key values are integrity, professionalism, and efficiency.
 What problems exist in cyberspace today that pose the greatest threat to people?
 How are the less-affluent organizations and nations able to protect themselves against cyber warfare?
@@ -30,6 +33,7 @@ Daniel:
 Picture link
 
 Brief Biography:
+
 Daniel Dongon is a Computer Science major at CSU East Bay and attending UC Berkeley part-time. Currently employed by the U.S. Army, Dongon has experience with both the cyber warfare and signal operations sectors of the military having been temporarily assigned to shadow the 319th Signal Battalion at Camp Parks, Dublin, CA and is currently in competition for an internship at the Aberdeen Test Center. Proficiency in academics from understanding C++, Python, and more, while also receiving specialized training in military signaling equipment makes him an excellent source to go to in regards to understanding the environment, operations and employment of cyber warfare and its effects on everyday life.
 
 
@@ -37,6 +41,7 @@ Hansen:
 Picture link
 
 Brief Biography:
+
 Hansen is a student at California State University East Bay, majoring in Computer Science. He is currently working on a bachelor's degree, being on their junior year of college. He has worked with others in developing completed projects, utilizing languages such as C++ and python to complete assignments. He’s also had some experience in categorizing data and indexing systems due to his experience working in a school library. Some things related to the field include his courses upon cybersecurity itself, in which he had learned different methods people use to find flaws in a system and gain access to a user’s device.
 
 Yuchen:
@@ -49,6 +54,7 @@ Mika:
 Picture link (temporary)
 
 Brief Biography:
+
 Mika is a transfer student from Diablo Valley College and is now an undergraduate student at California State University East Bay. He is currently in his senior year at CSU East Bay and is working toward his bachelor’s degree in Computer Science. He also has a potential internship lined up with Egnyte, a software company based in Mountain View California. Some of his strengths include collaboration and proficiency in C++. Due to previous job experience in various retail and food service jobs, he is able to interact with clients and customers quite well. Mika has also worked as a producer for platinum artists and other artists with millions of streams across various streaming platforms and is able to adapt and work with many programming languages and operating systems.
 
 
