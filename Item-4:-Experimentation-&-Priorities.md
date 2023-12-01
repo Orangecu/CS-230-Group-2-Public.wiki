@@ -37,3 +37,8 @@ Experiment- Conduct a widespread advertising campaign targeted to companies in t
 Tools- Social media accounts, sales representatives
 
 Customer Involvement- The existing clients currently held in the states could contribute by suggesting CyberGate to their international partners or branches.
+
+
+B) Prioritization:
+
+We will be conducting the hackathon experiment first. That is because in order to become an attractive competitor in the market, we must ensure that the skill of our personnel are up to par. By conducting these hackathon events, we will gradually improve the performance of all of our people so that they'll be well-trained and dependable when they receive a real assignment.
