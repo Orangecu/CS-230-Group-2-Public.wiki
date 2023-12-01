@@ -68,7 +68,25 @@ Mika is a transfer student from Diablo Valley College and is now an undergraduat
 
 E. Strategy
 
-CyberGate will first focus on developing the experience of our own staff with the goal of being able to provide effective protection/breaching methods which would be rivaled by few other contractors. From there, we will establish long-lasting and trustworthy relationships with our existing clients, which will be done by continuing to perform our job effectively and will help us gradually expand our client base. After establishing that foundation, we will then seek to open up the borders of our operations and begin work on an international scale.
+CyberGate will first focus on developing the experience of our own staff with the goal of being able to provide effective protection/breaching methods which would be rivaled by few other contractors. 
+
+O- Develop the technical skillset of our staff
+
+KR1- Host 1 Hackathon per quarter
+
+
+From there, we will establish long-lasting and trustworthy relationships with our existing clients, which will be done by continuing to perform our job effectively and will help us gradually expand our client base. 
+
+O- Establish long-lasting and trustworthy relationships with our clients
+
+KR1- Implement a review survey for each client and achieve at least a 80% response rate
+
+
+After establishing that foundation, we will then seek to open up the borders of our operations and begin work on an international scale.
+
+O- Expand our borders to possess a client base of an international scale.
+
+KR1- Reach out to and obtain at least 1 business client in South Korea, Japan, Germany, and France each.
 
 Our potential competitors would include companies that also provide their own methods of cybersecurity, notably McAfee and their antivirus software. Their early years were within the infancy of the internet as it was slowly becoming more mainstream, and they saw great success in being one of the first companies to provide protection against threats like viruses in an environment where not many people were familiar enough to combat them. However, over time they began to lose the trust of their customer base as their antivirus software was found to be inefficient, often being unnecessarily bloated and degrading system performance. CyberGate seeks to differentiate itself by first beginning as a contracting company working for larger companies or government agencies, tailoring our services to be the most efficient for each client’s situation, and placing an emphasis on long-standing relationships with those that we work with.
 
